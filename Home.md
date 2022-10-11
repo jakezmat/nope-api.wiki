@@ -4,7 +4,7 @@
 
 List of functioning features in the app as well as goals down the road.
 
-## [Schema](https://github.com/jakezmat/nope-api/wiki/Schema)
+## [🧵 Schema](https://github.com/jakezmat/nope-api/wiki/Schema)
 
 Image of the database schema followed in the app.
 
