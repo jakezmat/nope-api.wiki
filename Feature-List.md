@@ -24,6 +24,8 @@
 - Display business in review order descending. 
 - Suggested search based off recent searches.
 - Easily accessible throughout entire website navbar.
+- Search displays filters on left side of page.
+- Search displays map of businesses.
 
 # 🏷️ Tags
 - Add tags to your business.
