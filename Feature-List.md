@@ -56,6 +56,8 @@
 
 ##
 
+# Stretch Goals
+
 # 🆕 Recent Activity
 - Display recently made reviews on the front page.
 
