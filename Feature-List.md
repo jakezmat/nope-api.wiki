@@ -1,4 +1,4 @@
-# 🏠 Businesses
+# 🏢 Businesses
 - List of all businesses available.
 - Create a business listing for your business.
 - Edit your business details.
