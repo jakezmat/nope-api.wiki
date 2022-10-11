@@ -6,6 +6,8 @@ List of functioning features in the app as well as goals down the road.
 
 ## [🏪 Redux State](https://github.com/jakezmat/nope-api/wiki/Redux-State)
 
+Redux store shape that the app will follow.
+
 ## [🧵 Schema](https://github.com/jakezmat/nope-api/wiki/Schema)
 
 Image of the database schema followed in the app.
