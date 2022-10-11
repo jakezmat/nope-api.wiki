@@ -53,3 +53,19 @@
 - On creating a business have a selection of existing tags to choose from.
 - Edit existing tags on your business.
 - Display tags to your business.
+
+##
+
+# 🆕 Recent Activity
+- Display recently made reviews on the front page.
+
+# 📺 Amenities
+- Business can add, remove, or edit amenities they offer.
+
+# 🖼️ AWS
+- Allow users to upload photos of their business to their business page.
+- Allow users to upload photos for their reviews on a business page. 
+
+# 📍 Google Maps
+- Display a map of where searched businesses reside.
+
