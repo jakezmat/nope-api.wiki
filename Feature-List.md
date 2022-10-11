@@ -1,3 +1,12 @@
+| Features       | Create |  Read  | Update | Delete |
+|----------------|--------|--------|--------|--------|
+| Businesses     |   ✅   |   ✅  |   ✅  |   ✅  |
+| Reviews        |        |        |        |        |
+| Users          |        |        |        |        |
+| Search         |        |        |        |        |
+| Tags           |        |        |        |        |
+
+
 # 🏢 Businesses
 - List of all businesses available.
 - Create a business listing for your business.
