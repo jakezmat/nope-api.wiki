@@ -6,6 +6,13 @@
 | Search         | ✅      | ✅      | ❌  |  ❌  |
 | Tags           | ✅      |  ✅     | ✅      | ❌    |
 
+| Stretch goals  | Create |  Read  | Update | Delete |
+|----------------|--------|--------|--------|--------|
+| Recent Activity|        | ✅     |        |        |
+| Amenities      | ✅    | ✅     | ✅    | ✅     |
+| AWS            | ✅    | ✅     |        | ✅     |
+| Google Maps    |        | ✅     | ✅     |        |
+
 
 # 🏢 Businesses
 - List of all businesses available.
