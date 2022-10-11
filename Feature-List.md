@@ -1,19 +1,20 @@
 | Features       | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
-| Businesses     | ✅    | ✅  |   ✅  |   ✅  |
-| Reviews        | ✅     | ✅      | ✅      | ✅      |
-| Users          | ✅     | ✅      |  ❌ | ❌ |
-| Search         | ✅      | ✅      | ❌  |  ❌  |
-| Tags           | ✅      |  ✅     | ✅      | ❌    |
+| Businesses     | ✅     | ✅    | ✅     | ✅    |
+| Reviews        | ✅     | ✅    | ✅     | ✅    |
+| Users          | ✅     | ✅    | ❌     | ❌    |
+| Search         | ✅     | ✅    | ❌     | ❌    |
+| Tags           | ✅     | ✅    | ✅     | ❌    |
 
 ##
 
 | Stretch goals  | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
-| Recent Activity| ❌     | ✅     |❌      | ❌     |
-| Amenities      | ✅    | ✅     | ✅    | ✅     |
-| AWS            | ✅    | ✅     | ❌     | ✅     |
-| Google Maps    | ❌     | ✅     | ✅     | ❌     |
+| Recent Activity| ❌    | ✅     | ❌     | ❌    |
+| Review Images  | ✅    | ✅     | ✅     | ✅    |
+| Amenities      | ✅    | ✅     | ✅     | ✅    |
+| AWS            | ✅    | ✅     | ❌     | ✅    |
+| Google Maps    | ❌    | ✅     | ✅     | ❌    |
 
 ##
 
@@ -60,6 +61,9 @@
 
 # 🆕 Recent Activity
 - Display recently made reviews on the front page.
+
+# 💢 Review Images
+- Allow users to post images with their reviews.
 
 # 📺 Amenities
 - Business can add, remove, or edit amenities they offer.
