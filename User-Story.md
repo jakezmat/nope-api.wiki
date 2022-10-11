@@ -30,7 +30,7 @@ As a Noper, I would want the ability to find the details* of a business that I w
 - User does not need to be logged in to see all registered businesses
 - User does not need to be logged in to see and individual business’s details*
 - Able to easily find and read a business’s details*
--- Details* are placed in easy to read locations with adequate whitespace for readability.
+   - Details* are placed in easy to read locations with adequate whitespace for readability.
 
 
 ## Update
