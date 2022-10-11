@@ -7,7 +7,7 @@
 - Interactive business cards populated by search with rating and price details.
 - Full business details page with reviews, contact info, website, and address.
 
-# ⭐ Reviews
+# 💢 Reviews
 - Ability to leave a review with 1-5 nope rating.
 - Ability to delete reviews.
 - Display reviews on a specific business.
