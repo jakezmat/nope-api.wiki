@@ -1,5 +1,3 @@
-<img src=https://i.imgur.com/utualTg.png>
-
 # Welcome to the Nope wiki!
 
 ## [📰 Feature List](https://github.com/jakezmat/nope-api/wiki/Feature-List)
