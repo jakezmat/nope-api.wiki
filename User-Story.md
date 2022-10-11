@@ -13,7 +13,7 @@
 - Description
 
 ## Create
-### User Story:
+#### User Story:
 As a Nope business owner, I would like to be able to list my business on Nope for all past and future customers to be able to learn more about my business. As a wealthy business owner, I am creating/buying many businesses on any given day, so being able to add them to Nope at ease is crucial.
 
 ### Acceptance Criteria:
