@@ -1,4 +1,4 @@
-INTERMEDIATE Nope (Yelp Clone) Store Shape:
+**_INTERMEDIATE_ Nope (Yelp Clone) Store Shape:**
 
 ```
 store = {
