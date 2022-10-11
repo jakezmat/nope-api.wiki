@@ -98,34 +98,66 @@ As a Noper, I would like the opportunity to edit an existing review that I have 
 
 ## Delete 
 ### User Story:
+As a Noper, I would like to be able to delete a review that I left for a business if I feel that my review was inaccurate of my experience, or if I accidentally left a review for the wrong business.
 
 ### Acceptance Criteria:
+- Allows logged in users to see a “Delete Review” button next to their own reviews that can be clicked to delete that review.
+- After a review is deleted, the user is redirected to the business’s page that review was left on.
 
 # Search
 
 ## Create
 ### User Story:
+As a Noper I would like to search for businesses by their name in a searchfield that’s easy for me to find and easy for me to use. Font faces should appear clearly and easy for me to read.
 
 ### Acceptance Criteria:
+- Search bar must have placeholder text to clarify searchable content
+- Styling to match and compliment the page CSS
+- Red search magnifying glass that is clickable in case the Noper does not want to press ‘Return’ to get their results.
+- Search bar should drop down a menu on click displaying suggested or recently searched businesses.
+
 
 ## Read
 ### User Story:
+The search should display and lay out the results in a clear and concise order. As a noper it's important for me to have my search results in review based descending order.
 
 ### Acceptance Criteria:
+- Search results must display in a list type fashion.
+- Results should be
+  - Numbered
+  - First image uploaded 
+  - Business name 
+  - Details (or top review) 
+  - Reviews (how many included)
+  - Tags
+  - Price Range
+- On hover the results should have a CSS effect of the business card to show that you are hovering that specific business.
+- Entire business card should be clickable.
 
 # Business Tags
 
 ## Create
 ### User Story:
+As a business owning Noper, I want to be able to apply my business to a tag/category so that customers looking for specific services can find my business. I also want the ability to add these tags later on, just in case I discover new categories that fit my business. 
 
 ### Acceptance Criteria:
+- Only logged in users with a registered business can create a tag for their business
+- Users can add tags to their business either upon creating the business or by clicking on a small icon on their business details page that allows them to type in/select a category to their business.
+- Tags can be 2 words at most
 
 ## Read
 ### User Story:
+As a Noper, I would like to be able to search for businesses relevant to my current needs. As a Noper, it is important for me to be able to find these businesses easily by clicking on tags (or typing in key words in the search bar)
 
 ### Acceptance Criteria:
+- All users can easily find and read tags associated to a business
+- Tags are clickable links that return all businesses associated to that tag
+- Tags take up minimal space, but are visible for each business on pages that display their information (all businesses page, business details page, etc)
 
 ## Update
 ### User Story:
+As a business owning noper, I would like to be able to update tags for my business. The ability to adapt is an essential skill of any great business, and I would value the ability to update those tags accordingly in case my business evolves to serve different types of customers.
 
 ### Acceptance Criteria:
+- Only an authorized user (owner) is able to update the tag with through the click of a button
+- Styled edit icon on the business details page that allows the user to select which tags to be removed/added
