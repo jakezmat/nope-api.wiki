@@ -8,10 +8,10 @@
 
 | Stretch goals  | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
-| Recent Activity|        | ✅     |        |        |
+| Recent Activity| ❌     | ✅     |❌      | ❌     |
 | Amenities      | ✅    | ✅     | ✅    | ✅     |
-| AWS            | ✅    | ✅     |        | ✅     |
-| Google Maps    |        | ✅     | ✅     |        |
+| AWS            | ✅    | ✅     | ❌     | ✅     |
+| Google Maps    | ❌     | ✅     | ✅     | ❌     |
 
 
 # 🏢 Businesses
