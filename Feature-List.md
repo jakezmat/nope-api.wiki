@@ -6,6 +6,8 @@
 | Search         | ✅      | ✅      | ❌  |  ❌  |
 | Tags           | ✅      |  ✅     | ✅      | ❌    |
 
+##
+
 | Stretch goals  | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
 | Recent Activity| ❌     | ✅     |❌      | ❌     |
