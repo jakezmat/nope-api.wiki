@@ -23,7 +23,7 @@
 
 * `owner_id` references `users` table
 
-## `businesses_images`
+## `business_images`
 
 |  column name   | data type | details                   |
 |----------------|-----------|---------------------------|
