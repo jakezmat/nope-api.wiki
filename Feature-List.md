@@ -2,9 +2,9 @@
 |----------------|--------|--------|--------|--------|
 | Businesses     | ✅    | ✅  |   ✅  |   ✅  |
 | Reviews        | ✅     | ✅      | ✅      | ✅      |
-| Users          | ✅     | ✅      |  ✅     | ✅      |
-| Search         | ✅      | ✅      |  ✅     | ✅      |
-| Tags           | ✅      |  ✅     | ✅      | ✅      |
+| Users          | ✅     | ✅      |    |    |
+| Search         | ✅      | ✅      |     |     |
+| Tags           | ✅      |  ✅     | ✅      |      |
 
 
 # 🏢 Businesses
@@ -42,5 +42,4 @@
 - Filter businesses on search through tags.
 - On creating a business have a selection of existing tags to choose from.
 - Edit existing tags on your business.
-- Delete existing tags on your business.
 - Display tags to your business.
