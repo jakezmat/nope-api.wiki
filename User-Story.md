@@ -56,6 +56,7 @@ As a business owner in such unpredictable economic times, it is important for me
     - All related details* are deleted with it.
     - The user is notified that their business has been removed from Nope’s business listings.
     - If a business is deleted, all of its reviews are also deleted.
+- The user is redirected to their "Your Businesses" page after deleting a business.
 
 # 💢 Reviews
 
