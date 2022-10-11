@@ -1,4 +1,4 @@
-# Businesses
+# 🏢 Businesses
 *Details: 
 (Any asterisk on keyword ‘details’ is referring to this list).
 - Price range
@@ -57,7 +57,7 @@ As a business owner in such unpredictable economic times, it is important for me
     - The user is notified that their business has been removed from Nope’s business listings.
     - If a business is deleted, all of its reviews are also deleted.
 
-# Reviews
+# 💢 Reviews
 
 ## Create
 ### User Story:
@@ -104,7 +104,7 @@ As a Noper, I would like to be able to delete a review that I left for a busines
 - Allows logged in users to see a “Delete Review” button next to their own reviews that can be clicked to delete that review.
 - After a review is deleted, the user is redirected to the business’s page that review was left on.
 
-# Search
+# 🔍 Search
 
 ## Create
 ### User Story:
@@ -134,7 +134,7 @@ The search should display and lay out the results in a clear and concise order. 
 - On hover the results should have a CSS effect of the business card to show that you are hovering that specific business.
 - Entire business card should be clickable.
 
-# Business Tags
+# 🏷️ Business Tags
 
 ## Create
 ### User Story:
