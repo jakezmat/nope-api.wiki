@@ -15,6 +15,7 @@
 | AWS            | ✅    | ✅     | ❌     | ✅     |
 | Google Maps    | ❌     | ✅     | ✅     | ❌     |
 
+##
 
 # 🏢 Businesses
 - List of all businesses available.
