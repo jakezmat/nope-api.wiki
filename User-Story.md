@@ -30,7 +30,7 @@ As a Noper, I would want the ability to find the details* of a business that I w
 - User does not need to be logged in to see all registered businesses
 - User does not need to be logged in to see and individual business’s details*
 - Able to easily find and read a business’s details*
-   - Details* are placed in easy to read locations with adequate whitespace for readability.
+  - Details* are placed in easy to read locations with adequate whitespace for readability.
 
 ## Update
 ### User Story:
@@ -46,25 +46,55 @@ It is important for me to be able to adjust the details* of my business such as 
 
 ## Delete 
 ### User Story:
+As a business owner in such unpredictable economic times, it is important for me to have the freedom to immediately remove my business from the site whenever I see fit. 
 
 ### Acceptance Criteria:
+- User must be logged in as authorized owner for delete button to appear
+- Authorized user (owner) is able to delete the business with the click of a button
+  - Feature will have confirmation step to prevent accidental deletions 
+  - When a business is deleted:
+    - All related details* are deleted with it.
+    - The user is notified that their business has been removed from Nope’s business listings.
+    - If a business is deleted, all of its reviews are also deleted.
 
 # Reviews
 
 ## Create
 ### User Story:
+As a logged in Noper, I would like to be able to leave detailed reviews and a rating of businesses that I visited. I want to be able to inform other Nopers if a business is worth visiting or if it should be avoided.
 
 ### Acceptance Criteria:
+- Only logged in users can leave a review.
+- Able to leave a review that contains a description and a number rating (1-5)
+- Display a button at the bottom of a business’s page labeled “Leave a Review” for logged in users that are not owners of that business.
+- Clicking the “Leave a Review” button navigates to a new page with the review form.
 
 ## Read
 ### User Story:
+As a business owner, I want to be able to read reviews about my business to know how I can improve the customer experience. Reviews should be displayed on a business’s individual page, ordered by date, so that customers can have the most up to date information about the business they intend to visit.
 
 ### Acceptance Criteria:
+- Reviews of a business must be displayed at the bottom of that business’s page.
+- Reviews should be ordered by the most recent review to the oldest.
+- All reviews should feature:
+  - The user that posted the review
+  - The date the review was posted (or updated)
+  - The description of the review
+  - The rating of the review (1-5)
+- Should display the average rating of a business based on the total rating of each review divided by the number of reviews.
+- Should display the number of reviews of any given rating (i.e. x amount of 5 star reviews).
 
 ## Update
 ### User Story:
+As a Noper, I would like the opportunity to edit an existing review that I have written for a business if the quality of service I experienced changed since my last visit.
 
 ### Acceptance Criteria:
+- Allow logged in users to click an “Edit Review” button to edit a review they have already written.
+  - Able to change or add to the existing description.
+  - Able to change the existing rating to a new one.
+- Similar to create, clicking on the “Edit Review” button will either navigate to a new page with the form, or display a modal.
+- The displayed date of the review changes from when it was created to when it was edited.
+
 
 ## Delete 
 ### User Story:
