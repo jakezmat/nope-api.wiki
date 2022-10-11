@@ -1,10 +1,10 @@
 | Features       | Create |  Read  | Update | Delete |
 |----------------|--------|--------|--------|--------|
-| Businesses     |   ✅   |   ✅  |   ✅  |   ✅  |
-| Reviews        |        |        |        |        |
-| Users          |        |        |        |        |
-| Search         |        |        |        |        |
-| Tags           |        |        |        |        |
+| Businesses     | ✅    | ✅  |   ✅  |   ✅  |
+| Reviews        | ✅     | ✅      | ✅      | ✅      |
+| Users          | ✅     | ✅      |  ✅     | ✅      |
+| Search         | ✅      | ✅      |  ✅     | ✅      |
+| Tags           | ✅      |  ✅     | ✅      | ✅      |
 
 
 # 🏢 Businesses
