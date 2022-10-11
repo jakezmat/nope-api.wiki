@@ -13,7 +13,7 @@
 - Description
 
 ## Create
-#### User Story:
+### User Story:
 As a Nope business owner, I would like to be able to list my business on Nope for all past and future customers to be able to learn more about my business. As a wealthy business owner, I am creating/buying many businesses on any given day, so being able to add them to Nope at ease is crucial.
 
 ### Acceptance Criteria:
@@ -32,31 +32,70 @@ As a Noper, I would want the ability to find the details* of a business that I w
 - Able to easily find and read a business’s details*
    - Details* are placed in easy to read locations with adequate whitespace for readability.
 
-
 ## Update
+### User Story:
+It is important for me to be able to adjust the details* of my business such as the price range, services offered, and business related images to reflect the most current status of my business for the public.
+ 
+### Acceptance Criteria:
+- The user must be logged in as the owner of the business to edit any of its details*.
+  - The option to edit details* only appears when logged in as the authorized user
+  - Edit Details button allows you to edit the business’s details
+- Dropdown menu has a link/button redirecting to a page with all of the logged in user’s owned businesses. Here, the authorized user can update their business’ details*.
+- Upon updating a business’s details*, the user is redirected to the business’s individual page.
+
 
 ## Delete 
+### User Story:
+
+### Acceptance Criteria:
 
 # Reviews
 
 ## Create
+### User Story:
+
+### Acceptance Criteria:
 
 ## Read
+### User Story:
+
+### Acceptance Criteria:
 
 ## Update
+### User Story:
+
+### Acceptance Criteria:
 
 ## Delete 
+### User Story:
+
+### Acceptance Criteria:
 
 # Search
 
 ## Create
+### User Story:
+
+### Acceptance Criteria:
 
 ## Read
+### User Story:
+
+### Acceptance Criteria:
 
 # Business Tags
 
 ## Create
+### User Story:
+
+### Acceptance Criteria:
 
 ## Read
+### User Story:
+
+### Acceptance Criteria:
 
 ## Update
+### User Story:
+
+### Acceptance Criteria:
