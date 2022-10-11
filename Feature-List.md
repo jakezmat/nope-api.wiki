@@ -9,6 +9,7 @@
 
 # 💢 Reviews
 - Ability to leave a review with 1-5 nope rating.
+- Ability to edit/update a previously written review.
 - Ability to delete reviews.
 - Display reviews on a specific business.
 - Aggregate data on each business from reviews.
