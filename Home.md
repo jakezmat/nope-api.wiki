@@ -11,3 +11,5 @@ Image of the database schema followed in the app.
 ## [📚 User Story](https://github.com/jakezmat/nope-api/wiki/User-Story)
 
 List of the user story and acceptance criteria for each feature.
+
+## 🚊 API Routes
