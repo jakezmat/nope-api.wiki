@@ -26,7 +26,7 @@ As a Nope business owner, I would like to be able to list my business on Nope fo
 ### User Story:
 As a Noper, I would want the ability to find the details* of a business that I want to either visit, or just learn more about. Easily finding the location, average rating, and price range on the business’s page is important to me as this information is what will allow me to make my decision in spending my hard earned dollars at said business.
 
-## Acceptance Criteria:
+### Acceptance Criteria:
 - User does not need to be logged in to see all registered businesses
 - User does not need to be logged in to see and individual business’s details*
 - Able to easily find and read a business’s details*
