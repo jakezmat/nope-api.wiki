@@ -1,7 +1,8 @@
 INTERMEDIATE Nope (Yelp Clone) Store Shape:
 
-
+```
 store = {
+
     session: {},
     businesses: {
 
@@ -50,3 +51,4 @@ store = {
         },
     },
 }
+```
