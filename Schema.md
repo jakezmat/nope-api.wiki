@@ -1,4 +1,5 @@
-![Screenshot_91](https://user-images.githubusercontent.com/105745865/194987081-f1f90770-cb3e-411e-8c6c-60a84f57842c.png)
+![nope-schema](https://user-images.githubusercontent.com/105745865/195449011-ca25d1c3-3986-4a3f-8cc4-e48ef62ac468.png)
+
 
 # **Database Schema**
 
@@ -20,6 +21,7 @@
 | longitude      | integer   | not null                  |
 | latitude       | integer   | not null                  |
 | price_range    | integer   | not null                  |
+| website        | string    |                           |
 
 * `owner_id` references `users` table
 
